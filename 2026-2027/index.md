@@ -42,6 +42,7 @@ Find your row by your name. `1` = present, `0` = absent, `M` = excused. If somet
 The faculty hosts open AI models you can call from your app through OpenAI-compatible endpoints:
 * [**LLMHub (GPU, no VPN needed)**](./llmhub.md): the faculty AI platform, with sign-in through your institutional Microsoft account (2 models for now, one of them accepts images)
 * [**Faculty deploy server (CPU) and ready-to-use CPU models (through the faculty VPN)**](./ai-server.md): how to deploy your app at `https://www.scs.ubbcluj.ro/aiinference/N/`, and gpt-oss-20b with a team API key
+* [**Faculty GPU servers for training (MLHub)**](./gpu-training.md): train or fine-tune your model on a faculty GPU, then take the model to your app (not for deploy)
 
 ## Kiro for Students (1,000 free credits per month)
 UBB is part of **Kiro for Students**: an AI coding assistant (IDE and agent) with **1,000 credits per month** for every student.

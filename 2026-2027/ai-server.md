@@ -7,6 +7,7 @@ The faculty gives the PPI teams one shared server (CPU only, no GPU):
 * **Part B, models:** an open language model, **gpt-oss-20b**, already runs on it. Your app calls it with your team's API key, from home or from the server. Your data stays inside the faculty.
 
 To reach the server itself (SSH, the model's API) you need the faculty VPN.
+To **train** a model on a GPU, use the [faculty GPU servers (MLHub)](./gpu-training.md) instead; this server is for running your app.
 
 > **The most important rule: install nothing on the system.** The server is shared by every team.
 > Everything you install goes **only into your own venv**, inside your own folder:
