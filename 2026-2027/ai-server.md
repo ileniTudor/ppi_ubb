@@ -20,6 +20,8 @@ To reach the server itself (SSH, the model's API) you need the faculty VPN.
 ## 1. Connect to the faculty VPN
 
 The server is only reachable through the faculty VPN (WireGuard).
+The faculty's official guide: [**WireGuard setup (IT manual, cs.ubbcluj.ro)**](https://www.cs.ubbcluj.ro/internal/itmanual/wireguard/wireguard.html).
+In short:
 
 1. Open [**https://www.cs.ubbcluj.ro/vpn/**](https://www.cs.ubbcluj.ro/vpn/) and click **Sign in with Microsoft**, with your university account.
 2. Generate and download your WireGuard configuration file.
