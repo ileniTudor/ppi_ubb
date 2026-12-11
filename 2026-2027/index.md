@@ -38,6 +38,7 @@ Find your row by your name. `1` = present, `0` = absent, `M` = excused. If somet
 3.  **Lab 3:** [From prompt to model: AI in your product](./labs/sem3-ai1.pdf)
 4.  **Lab 4:** [Your model, live: AI demo](./labs/sem4-ai-demo.pdf)
 5.  **Lab 5:** [Teach the model new habits: fine-tuning](./labs/sem5-finetune.pdf)
+6.  **Lab 6:** [How to pitch](./labs/sem6-how-to-pitch.pdf)
 
 ## AI Models for Your Product
 The faculty hosts open AI models you can call from your app through OpenAI-compatible endpoints:
