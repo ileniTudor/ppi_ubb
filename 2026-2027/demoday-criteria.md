@@ -47,4 +47,31 @@ No API keys in the frontend or in git.
 * Fictitious data only, no real patient data.
 
 ## Business
-*To be published.*
+**1. Market description**
+* Market segmentation
+* Customer distinctive elements according to the segmentation
+* Market size and depth
+* Opportunities identified in the analyzed markets
+
+**2. Industry and competitiveness analysis**
+* Analysis of the main competitors (competitive advantages, advantages of competitors in the target markets)
+* What are the key elements that define the industry / business field?
+* Regarding the industry and competitors, how can the organization develop a competitive advantage?
+
+**3. Value proposition**
+* What are the benefits offered by the product?
+* What are the experiences offered by the product?
+* What are the competitive advantages of the product in relation to competitors?
+* How does the product respond to customer needs (emotions, fears, actions)?
+* If there are substitute products, how does your product address this threat?
+* How does the product remove customers from inertia (purchases from the competition)?
+
+**4. Business model**
+* Key partners
+* Key activities
+* Key resources
+* Value proposition (in one sentence)
+* Customer relationship
+* Channels to customers
+* Customer / market segments
+* Monetization model
